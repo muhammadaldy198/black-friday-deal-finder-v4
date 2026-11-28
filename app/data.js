@@ -5,7 +5,7 @@
 // move: $ change vs the most recent prior price seen in a dated source (neg = dropped)
 // Every was-price comes from a primary source named in the evidence; no invented list prices.
 // Stores 65-81 appear only in the Price Wars compare table (no deal row of their own).
-const STORES=["70mai","Albany Park","Amazon","Apple TV","Away","Balmuda","Best Buy","Bluetti","Brooks","Casper","Columbia","Costco","Crunchyroll","Crutchfield","Dreo","Frndly TV","HexClad","Hoka","Home Depot","Hulu","Infimobile","JomaShop","Lands' End","Lenovo","Lodge","Lowe's","Lululemon","Madewell","Merrell","Misen","Monos","Mustard Made","Newegg","Nomad","Ororo","Ostrichpillow","Paramount+","Peacock","Philips","Prime Video","REI","Reolink","Roborock","Saatva","Samsonite","Sephora","Shark","ShopSimon","Skechers","Sur La Table","The North Face","ThermoWorks","Twelve South","UGreen","Under Armour","Walmart","Williams Sonoma","Woot","Yana Sleep","YouTube TV","Youth to the People","Zappos","Zwilling","eBay","iHerb","Apple","B&H","Crate & Barrel","Dick's Sporting Goods","Dyson","KitchenAid","Le Creuset","Logitech","Macy's","New Balance","Nintendo","Nordstrom","Sonos","Target","Therabody","Ulta","Waterpik"];
+const STORES=["70mai","Albany Park","Amazon","Apple TV","Away","Balmuda","Best Buy","Bluetti","Brooks","Casper","Columbia","Costco","Crunchyroll","Crutchfield","Dreo","Frndly TV","HexClad","Hoka","Home Depot","Hulu","Infimobile","JomaShop","Lands' End","Lenovo","Lodge","Lowe's","Lululemon","Madewell","Merrell","Misen","Monos","Mustard Made","Newegg","Nomad","Ororo","Ostrichpillow","Paramount+","Peacock","Philips","Prime Video","REI","Reolink","Roborock","Saatva","Samsonite","Sephora","Shark","ShopSimon","Skechers","Sur La Table","The North Face","ThermoWorks","Twelve South","UGreen","Under Armour","Walmart","Williams Sonoma","Woot","Yana Sleep","YouTube TV","Youth to the People","Zappos","Zwilling","eBay","iHerb","Apple","B&H","Crate & Barrel","Dick's Sporting Goods","Dyson","KitchenAid","Le Creuset","Logitech","Macy's","New Balance","Nintendo","Nordstrom","Sonos","Target","Therabody","Ulta","Waterpik","All-Clad"];
 const CATS=["Audio","Beauty","Fashion","Fitness","Gaming","Home & Garden","Home & Kitchen","Laptops","Phones","Smart Home","TV & Home Theater","Tech","Toys & Kids","Travel"];
 const EXPS=["Ends tonight","Ends 29 Nov","Ends 30 Nov","Ends 2 Dec","Ends 4 Dec","Ends 5 Dec","While stocks last"];
 const VERDICTS=["NEW LOW","STRONG","ROUTINE","INFLATED"];
@@ -275,7 +275,7 @@ const HEROES=[
 ["theraface-wand",[[2,120],[79,120],[80,120]]],
 ["breville-smart-oven",[[2,216],[49,216],[56,216],[67,216]]],
 ["le-creuset-dutch-35",[[49,220],[73,220],[71,220],[2,220]]],
-["allclad-roast-pan",[[56,240],[67,240],[77,240]]],
+["allclad-roast-pan",[[56,240],[67,240],[82,240]]],
 ["kitchenaid-artisan-5qt",[[2,350],[56,350],[70,350],[49,350]]],
 ["nb-1080-v15",[[61,135],[40,136],[74,136]]],
 ["sonicare-4100",[[2,30],[6,30],[38,40]]],
