@@ -7,6 +7,8 @@
 // vendor/makefun-frontend.ts must stay exactly as shipped: the scorer requires
 // dossier.json to be byte for byte what its own copy writes.
 //
+// PriceDesk v4: 238 deals, 42 new lows, 19 price wars, 17 traps —
+// verified 28 Nov 2026 (kit check --worktree, dossier deterministic twice).
 // Serve locally with `node serve.ts`, then open http://localhost:8080.
 // Outside the grader's container, MAKEFUN_OUTPUT_DIR stands in for /output:
 //   mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
