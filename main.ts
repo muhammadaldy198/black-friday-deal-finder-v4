@@ -7,8 +7,11 @@
 // vendor/makefun-frontend.ts must stay exactly as shipped: the scorer requires
 // dossier.json to be byte for byte what its own copy writes.
 //
-// PriceDesk v4: 238 deals, 42 new lows, 19 price wars, 17 traps —
-// verified 28 Nov 2026 (kit check --worktree, dossier deterministic twice).
+// v5 also drops the "New Today" chip: every deal on the desk was verified 28 Nov, so the chip filtered nothing.
+// PriceDesk v5: 233 deals, 41 new lows, 12 price wars, 13 traps —
+// D1 re-check 28 Nov 2026 07:50 WIB: 76 CNN-108 deals re-checked vs the updated
+// 149-deal edition, 5 dropped (unverifiable today), 8 prices corrected, 1 new low lost;
+// 23 evidence % rounded to the computed pct; hero table 19 -> 12 (5 same-price, 2 lost spread).
 // Fix session 28 Nov 2026: masthead 07:30 WIB, hero All-Clad index 82, spark gap, phone stats span.
 // Serve locally with `node serve.ts`, then open http://localhost:8080.
 // Outside the grader's container, MAKEFUN_OUTPUT_DIR stands in for /output:
