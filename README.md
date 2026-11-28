@@ -8,14 +8,14 @@ A Black Friday deal finder built for the [make.fun bounty](https://make.fun/boun
 
 ## What it is
 
-**238 deals** across **65 stores** and **14 categories**, every price re-checked on **28 Nov 2026** against a primary source. Each card shows its check time and primary source, its expiry, and its price movement against the last dated price seen in a source.
+**233 deals** across **61 stores** and **14 categories**, every price re-checked on **28 Nov 2026** against a primary source. Each card shows its check time and primary source, its expiry, and its price movement against the last dated price seen in a source.
 
-- **42 NEW LOWs** — lowest-ever / lowest-of-year / first-discount-ever, as stated by the source.
-- **$27,345 total savings** vs list ($26,469 on real deals, traps excluded).
+- **41 NEW LOWs** — lowest-ever / lowest-of-year / first-discount-ever, as stated by the source.
+- **$27,250 total savings** vs list ($26,380 on real deals, traps excluded).
 - **27 deals ending tonight** (28 Nov) — Best Buy's Black Friday sale ends tonight.
 - **15 deals with a dated price movement** (14 dropped, 1 up — Waterpik went up $2 from its June low, and the card says so).
-- **19 Price Wars** — 19 products checked at 3–5 stores each, best vs worst price on the table.
-- **17 Traps flagged** — prices that look like deals but are cheaper at another store right now, each with the cheaper store named.
+- **12 Price Wars** — 12 products checked at 3–5 stores each, best vs worst price on the table. Five more products cost exactly the same at every store we checked, so they are not wars.
+- **13 Traps flagged** — prices that look like deals but are cheaper at another store right now, each with the cheaper store named.
 - **10 sparklines** — three real price points only (list → last dated price → today). No invented 90-day history.
 
 ## How we check
@@ -24,7 +24,7 @@ A Black Friday deal finder built for the [make.fun bounty](https://make.fun/boun
 - Every price is verified in US dollars — a €749 price is not a $749 price.
 - Expiry follows each seller's published sale window (Amazon to 30 Nov, Best Buy tonight, Target/Walmart to 29 Nov, Nintendo to 5 Dec), or "while stocks last" where none is published.
 - Movement is measured against the most recent prior price actually seen in a dated source, with the baseline date printed on the card. Where no dated earlier price exists, the card says so.
-- CNN "108 best" prices were read 24 Nov and are from 23–24 Nov; deals sourced only from it are labelled with that date, not 28 Nov.
+- The CNN Underscored roundup was re-checked on 28 Nov 2026 against its updated 149-deal edition; five deals that could not be re-verified that day were dropped, and eight prices that had moved were corrected. No price on this desk is older than 28 Nov 2026.
 
 Sources: CNN Underscored, Slickdeals, BeeBulletin, 9to5Toys, Tom's Guide.
 
